@@ -1,0 +1,19 @@
+# All paths are relative to the project root.
+
+artifacts_dir: artifacts
+
+data:
+  raw_dir: artifacts/data/raw
+  processed_dir: artifacts/data/processed
+  raw_csv: artifacts/data/raw/iris.csv
+  processed_joblib: artifacts/data/processed/processed.joblib
+
+model:
+  model_dir: artifacts/model
+  model_path: artifacts/model/model.joblib
+  run_id_path: artifacts/model/run_id.txt
+
+mlflow:
+  experiment_name: iris-logreg
+  # Keep empty to use MLflow default local store (./mlruns).
+  tracking_uri: ""

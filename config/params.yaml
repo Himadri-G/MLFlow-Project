@@ -1,0 +1,11 @@
+# Training / split parameters.
+split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+train:
+  # LogisticRegression hyperparameters.
+  C: 1.0
+  max_iter: 300
+  solver: lbfgs
